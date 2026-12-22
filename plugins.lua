@@ -33,6 +33,7 @@ return {
   mine("rift-increment"),       -- <C-a> / <C-x> add to / subtract from a number
   mine("rift-rerun"),           -- Alt+r / Alt+Shift+r re-run the last / second-last terminal command
   mine("rift-jumplist"),        -- <C-o> / <C-i> jump list
+  mine("rift-flipcase"),        -- `~` flips case (Normal and Visual)
   mine("rift-record"),          -- :record ... :record writes a rift-replay script of your keys
   -- Off for now: not ported to rift 0.8 yet.
   -- mine("riftquire"),         -- vimquire for rift: :Search, :SearchSources, ...
